@@ -6,7 +6,6 @@ FROM regions
 ORDER BY Оборот_розница DESC
 LIMIT 10;
 
--- ТОП-10 регионов по доле малого бизнеса в рознице
 
 SELECT
     region,
@@ -15,7 +14,6 @@ FROM sales
 ORDER BY retail_share DESC
 LIMIT 10;
 
--- Регионы, где роль малого бизнеса в общепите выше, чем в рознице
 
 SELECT
     region,
@@ -27,7 +25,6 @@ WHERE food_share > retail_share
 ORDER BY difference DESC
 LIMIT 10;
 
--- Регионы с высоким оборотом и высокой долей малого бизнеса
 
 SELECT
     region,
